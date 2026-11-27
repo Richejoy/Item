@@ -1,0 +1,11 @@
+ITEM
+
+couleur
+bleu = #007dba
+vert = #00a859
+rouge = #ff0000
+
+polices
+apple garamond bold
+calisto mt bold italic
+times new roman
